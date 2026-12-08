@@ -2574,7 +2574,7 @@
       "name": "KuKuInventory",
       "id": "inventory@elkuku",
       "category": "Misc",
-      "version": "0.14",
+      "version": "0.15",
       "namespace": "https://github.com/IITC-CE/ingress-intel-total-conversion",
       "updateURL": "https://raw.githubusercontent.com/IITC-CE/Community-plugins/master/dist/elkuku/inventory.meta.js",
       "downloadURL": "https://raw.githubusercontent.com/IITC-CE/Community-plugins/master/dist/elkuku/inventory.user.js",
@@ -2590,7 +2590,7 @@
       ],
       "preview": "https://elkuku.github.io/iitc-kuku-inventory/assets/img/screenshot-001.png",
       "id_hash": "inventory-by-elkuku",
-      "updatedAt": "2026-11-20T14:27:53.000Z",
+      "updatedAt": "2026-12-08T09:41:04.354Z",
       "_depends_links": [
         {
           "id": "helper-handlebars@elkuku",

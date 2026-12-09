@@ -2590,7 +2590,7 @@
       ],
       "preview": "https://elkuku.github.io/iitc-kuku-inventory/assets/img/screenshot-001.png",
       "id_hash": "inventory-by-elkuku",
-      "updatedAt": "2026-12-08T09:41:04.354Z",
+      "updatedAt": "2026-12-08T09:41:09.000Z",
       "_depends_links": [
         {
           "id": "helper-handlebars@elkuku",

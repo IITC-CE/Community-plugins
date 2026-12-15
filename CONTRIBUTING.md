@@ -6,7 +6,7 @@ Plugins are usually developed and stored in usable form in the code repositories
 
 You can use both github and other version control systems or host the plugin on your own site.
 
-You only need to make sure the plugin is always available to our catalog build system and have the following fields in the "==UserScript==" block: `updateURL`, `downloadURL`.
+You only need to make sure the plugin is always available to our catalog build system and have the following fields in the `==UserScript==` block: `updateURL`, `downloadURL`.
 
 ## Adding the plugin to catalog
 
@@ -20,7 +20,7 @@ updateURL: https://iitc.app/build/release/plugins/cache-portals-on-map.meta.js
 downloadURL: https://iitc.app/build/release/plugins/cache-portals-on-map.user.js
 ```
 
-- You can also overwrite values from the "==UserScript==" blocks or add new values. See [Possible key types](#possible-key-types).
+- You can also overwrite values from the `==UserScript==` blocks or add new values. See [Possible key types](#possible-key-types).
 - Make sure that your plugin does not use features that could be dangerous to the user. Otherwise you need to specify them in the `antiFeatures` key. See [Anti-features](#anti-features).
 - Make a commit and send a PR with the changes to this repository.
 
@@ -33,18 +33,18 @@ Mandatory:
 
 Conditional:
 
-- `name` - Usually plugins have the `name` key in the "==UserScript==" block. If your plugin does not have this key, it must be specified.
+- `name` - Usually plugins have the `name` key in the `==UserScript==` block. If your plugin does not have this key, it must be specified.
 - `antiFeatures` - If your plugin uses dangerous features, you should list them. [Anti-features](#anti-features).
 
 Optional:
 
-- `preview` - A preview image for your plugin. It is only used by the catalog and is not copied into the published "==UserScript==" block. Falls back to the `@screenshot` value from the plugin's "==UserScript==" block when unset.
+- `preview` - A preview image for your plugin. It is only used by the catalog and is not copied into the published `==UserScript==` block. Falls back to the `@screenshot` value from the plugin's `==UserScript==` block when unset.
 - `issueTracker` - Link to issue tracker of plugin. (automatically generated if `downloadURL` points to GitHub or GitLab)
 - `depends` - List of plugins required for your plugin to work. As values, specify the `id` of the required plugins.
 - `recommends` - List of plugins recommended for your plugin to work. As values, specify the `id` of the recommended plugins.
 - `skipMatchCheck` - Set to "true" if the plugin is not intended to run on intel/missions sites.
 
-You can also override or add keys frequently used in the "==UserScript==" block:
+You can also override or add keys frequently used in the `==UserScript==` block:
 
 - `homepageURL` (automatically generated if `downloadURL` points to GitHub or GitLab)
 - `match`
@@ -93,7 +93,7 @@ A patch is appropriate when the fix is small and mechanical and the author was t
 It is not a way to add features or to rewrite a plugin, fork it and point `downloadURL` at your fork instead.
 Report the problem to the author first and link that issue in the patch, even if the repository looks abandoned.
 
-Patched plugins are marked as such: a `patch` key in `dist/meta.json`, a `patch` line in the "==UserScript==" block and a note in README.md.
+Patched plugins are marked as such: a `patch` key in `dist/meta.json`, a `patch` line in the `==UserScript==` block and a note in README.md.
 The patch date is appended to the version of the author, so that userscript managers see the update.
 
 See [patches/README.md](/patches/README.md) for how to create one.

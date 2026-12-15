@@ -407,7 +407,7 @@ Hides any portal that doesn&#39;t have a link or field from it.
 
 **Anti-features:** **[scraper](/CONTRIBUTING.md#anti-features)** 
 
-
+![preview](https://cdn.jsdelivr.net/gh/Artoria2e5/misc@master/ingress/highlight-7miss1.png)
 
 Find portals that are 1/2/3 resonators to level 8. Makes its own requests; use with caution.
 

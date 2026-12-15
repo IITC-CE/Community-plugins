@@ -500,13 +500,17 @@ const get_plugin_updated_at = (meta_path, commit_dates, dirty_files) => {
  * @param {string} dist_filename - Name of the .meta.js file in dist.
  * @return {Object<string, *>} The keys that are set, empty when the metadata file is gone.
  */
-const catalog_only_meta = (author, dist_filename) => {
+const catalog_only_meta = (author, dist_filename, meta = {}) => {
     const metadata = read_metadata_file(`../metadata/${author}/${dist_filename.replace(/\.meta\.js$/, '.yml')}`);
-    if (metadata === null) return {};
-
-    return Object.fromEntries(
+    const catalog_meta = metadata === null ? {} : Object.fromEntries(
         CATALOG_ONLY_KEYS.filter(key => metadata[key] !== undefined).map(key => [key, metadata[key]])
     );
+
+    if (catalog_meta.preview === undefined && meta.screenshot !== undefined) {
+        catalog_meta.preview = meta.screenshot;
+    }
+
+    return catalog_meta;
 };
 
 export const get_dist_plugins = async () => {
@@ -528,7 +532,7 @@ export const get_dist_plugins = async () => {
             meta.patchURL = `${PATCHES_BASE_URL}${author}/${dist_filename.replace(/\.meta\.js$/, '.patch')}`;
         }
         for (const key of CATALOG_ONLY_KEYS) delete meta[key]; // published before they were excluded
-        Object.assign(meta, catalog_only_meta(author, dist_filename));
+        Object.assign(meta, catalog_only_meta(author, dist_filename, meta));
 
         if (!meta.category) meta.category = 'Misc'; // published before it was required
         meta.description = remove_brackets(meta.description || "");

@@ -2,9 +2,9 @@
 // @author          Artoria2e5
 // @name            Highlight almost-8 portals
 // @category        Highlighter
-// @version         0.1.2
+// @version         0.1.3
 // @id              highlight-7miss1@Artoria2e5
-// @description     Find portals that are 1/2/3 resonators to level 8. Makes its own requests; use with caution.
+// @description     Find portals that are 1/2/3 resonators to level 8. Ideal for deciding on where to dine at. LEGEND: Magenta = 1, Red = 2, Yellow = 3, Grey = own reso present. CAUTION: makes portal-detail requests!
 // @namespace       https://github.com/IITC-CE/ingress-intel-total-conversion
 // @downloadURL     https://raw.githubusercontent.com/IITC-CE/Community-plugins/master/dist/Artoria2e5/highlight-7miss1.user.js
 // @updateURL       https://raw.githubusercontent.com/IITC-CE/Community-plugins/master/dist/Artoria2e5/highlight-7miss1.meta.js

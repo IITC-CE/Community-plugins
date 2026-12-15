@@ -3,9 +3,9 @@
 // @author          Artoria2e5
 // @name            Highlight almost-8 portals
 // @category        Highlighter
-// @version         0.1.2
+// @version         0.1.3
 // @id              highlight-7miss1@Artoria2e5
-// @description     Find portals that are 1/2/3 resonators to level 8. Makes its own requests; use with caution.
+// @description     Find portals that are 1/2/3 resonators to level 8. Ideal for deciding on where to dine at. LEGEND: Magenta = 1, Red = 2, Yellow = 3, Grey = own reso present. CAUTION: makes portal-detail requests!
 // @namespace       https://github.com/IITC-CE/ingress-intel-total-conversion
 // @downloadURL     https://raw.githubusercontent.com/IITC-CE/Community-plugins/master/dist/Artoria2e5/highlight-7miss1.user.js
 // @updateURL       https://raw.githubusercontent.com/IITC-CE/Community-plugins/master/dist/Artoria2e5/highlight-7miss1.meta.js
@@ -91,8 +91,12 @@ function wrapper(plugin_info) {
 				"Make a request queue that fires every 20 ms. Seems to kill the 502s, mostly.",
 				"Call .bringToFront() on the portal after highlighting.",
 				"Add 13387-byte screenshot."
-			]
-		}
+			],
+		},
+		{
+			version: "0.1.3",
+			changes: ["Make description more descriptive (add legend)."],
+		},
 	];
 
 	// use own namespace for plugin
@@ -207,7 +211,7 @@ function wrapper(plugin_info) {
 	};
 
 	setup.info = plugin_info; //add the script info data to the function as a property
-	if (typeof changelog !== "undefined") setup.info.changelog = changelog;
+	if (changelog === undefined) setup.info.changelog = changelog;
 	if (!window.bootPlugins) window.bootPlugins = [];
 	window.bootPlugins.push(setup);
 	// if IITC has already booted, immediately run the 'setup' function

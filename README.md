@@ -409,11 +409,11 @@ Hides any portal that doesn&#39;t have a link or field from it.
 
 ![preview](https://cdn.jsdelivr.net/gh/Artoria2e5/misc@master/ingress/highlight-7miss1.png)
 
-Find portals that are 1/2/3 resonators to level 8. Makes its own requests; use with caution.
+Find portals that are 1/2/3 resonators to level 8. Ideal for deciding on where to dine at. LEGEND: Magenta = 1, Red = 2, Yellow = 3, Grey = own reso present. CAUTION: makes portal-detail requests!
 
 *[Homepage](https://github.com/Artoria2e5/misc/issues)* |
 *[Issue tracker](https://github.com/Artoria2e5/misc/issues)* |
-*Version:* 0.1.2
+*Version:* 0.1.3
 
 
   
